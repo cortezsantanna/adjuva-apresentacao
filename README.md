@@ -59,6 +59,8 @@ Boa parte do dia do médico vai para digitar: prontuário, atestado, pedido de e
 
 **João Paulo Cortez**, ortopedista e fundador do Adjuva. Cirurgia do joelho e traumatologia esportiva.
 
+MÉDICO | CRM-CE 25432 | CRM-SP 165876
+
 ---
 
 **In English:** Adjuva is an AI clinical assistant for Brazilian physicians. It turns the visit into a draft chart, prescriptions and orders for the doctor to review and sign. The source code is private, and every patient shown here is fictitious.
